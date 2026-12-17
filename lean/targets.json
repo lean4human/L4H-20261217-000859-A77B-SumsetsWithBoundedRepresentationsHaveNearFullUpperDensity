@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000859-A77B-SumsetsWithBoundedRepresentationsHaveNearFullUpperDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c0bca8265cb54c2db1aa79cd1e27f04356d163079f2f9fe9f8a086f285b40527",
+      "source": {
+        "revision": "efb533d5df0a9231d4e3ac4c26527cdc548ff606",
+        "path": "README.md",
+        "sha256": "acbd3632a5f8d89e58467418b4bc851809d4f1066ef15444406341f47de7bc17",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 1.3, printed page 263, the sentence beginning “I would be satisfied” after the first sumset-density question.",
+        "prior_credit": "Paul Erdős posed the upper-density question in Section 1.3. The note to Erdős Problems 749 credits Aron Bhalla with a later construction in which the representation bound varies with the desired density."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$, are there a set $A\\subseteq\\mathbb{N}$ and a natural number $C$ such that $\\overline d(A+A)>1-\\varepsilon$ and $r_A(n)\\le C$ for every $n\\in\\mathbb{N}$?",
+          "title": "Sumsets with bounded representation counts and upper density near one",
+          "value": "The statement quantifies the amount of upper density that can be achieved while keeping one bound on all representations in the chosen set."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$，是否存在集合 $A\\subseteq\\mathbb{N}$ 和自然数 $C$，使得 $\\overline d(A+A)>1-\\varepsilon$，且对每个 $n\\in\\mathbb{N}$ 都有 $r_A(n)\\le C$？",
+          "title": "表示数有界的和集能否有任意接近一的上密度",
+          "value": "此命题量化和集能够达到的上密度，同一集合的所有表示数统一有界。"
+        }
+      }
+    }
+  }
 }
